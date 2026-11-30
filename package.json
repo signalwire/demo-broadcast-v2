@@ -10,7 +10,7 @@
   "license": "ISC",
   "dependencies": {
     "@signalwire/realtime-api": "^3.6.0",
-    "axios": "^1.2.2",
+    "axios": "^1.20.0",
     "better-sse": "^0.8.0",
     "dotenv": "^16.0.3",
     "ejs": "^3.1.8",
